@@ -1,2 +1,1 @@
-{"name":"Spieleabend","short_name":"Spieleabend","id":"./","start_url":"./","scope":"./","display":"standalone","background_color":"#1f7a3d","theme_color":"#1f7a3d","lang":"de",
-"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}]}
+{"name": "Spieleabend", "short_name": "Spieleabend", "lang": "de", "start_url": "./", "scope": "./", "display": "standalone", "background_color": "#1f7a3d", "theme_color": "#1f7a3d", "icons": [{"src": "icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon-512.png", "sizes": "512x512", "type": "image/png"}]}
